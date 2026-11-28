@@ -1,0 +1,15 @@
+# Jangan upload seluruh data mentah & file eksternal (CSV, PDF, Parquet, Excel)
+data/raw/*
+!data/raw/.gitkeep
+*.csv
+*.pdf
+*.xlsx
+*.xls
+
+# Cache & environment Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
